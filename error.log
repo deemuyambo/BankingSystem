@@ -3,4 +3,4 @@
 2026-12-04T05:09:13.263915800 - ERROR - wanted to deposit negative amount
 2026-12-04T05:09:48.792412500 - ERROR - wanted to deposit negative amount
 2026-12-04T05:11:20.126102900 - ERROR - Transfer less negative amount
-2026-12-04T05:12:37.735394 - ERROR - Transferring more than balance2026-12-05T05:31:56.533033100 - ERROR - Transfer failed: receiver not found
+2026-12-04T05:12:37.735394 - ERROR - Transferring more than balance2026-12-05T05:31:56.533033100 - ERROR - Transfer failed: receiver not found2026-12-11T04:37:29.481852700 - ERROR - Wanted to withdraw more than available balance

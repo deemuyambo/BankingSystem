@@ -20,6 +20,14 @@ public class Account {
         this.transactions = new ArrayList<>();
     }
 
+    public Account(String accountHolder, String accountNumber, double balance, Date dateCreated){
+        this.accountHolder = accountHolder;
+        this.accountNumber = accountNumber;
+        this.balance = balance;
+        this.dateCreated = dateCreated;
+        this.transactions = new ArrayList<>();
+    }
+
     public String getAccountHolder() {
         return accountHolder;
     }
@@ -66,6 +74,7 @@ public class Account {
             return;
         }
         this.balance += amount;
+        //AccountSaver.saveAccounts();
         transactions.add(new Transactions(TransactionType.DEPOSIT, amount));
 
     }
@@ -84,8 +93,7 @@ public class Account {
     }
 
     public String toString() {
-        return "ACCOUNT [ " + accountHolder + '\'' +
-                "], accountNumber: '" + accountNumber + '\'' +
+        return "ACCOUNT [" + accountHolder + "], accountNumber: " + accountNumber +
                 ", balance: " + balance +
                 ", dateCreated: " + dateCreated;
     }
