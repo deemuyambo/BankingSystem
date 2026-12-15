@@ -13,6 +13,12 @@ public class Transactions {
         this.date = new Date();
     }
 
+    public Transactions(Date date, TransactionType transactionType, double amount) {
+        this.date = new Date();
+        this.transactionType = transactionType;
+        this.amount = amount;
+    }
+
     public TransactionType getTransactionType() {
         return transactionType;
     }

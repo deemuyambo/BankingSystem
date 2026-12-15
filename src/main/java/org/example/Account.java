@@ -65,6 +65,7 @@ public class Account {
         }
         this.balance -= amount;
         transactions.add(new Transactions(TransactionType.WITHDRAW,amount));
+        TransactionSaver.saveTransactions(transactions);
     }
 
     public void deposit(double amount){
@@ -76,6 +77,7 @@ public class Account {
         this.balance += amount;
         //AccountSaver.saveAccounts();
         transactions.add(new Transactions(TransactionType.DEPOSIT, amount));
+        TransactionSaver.saveTransactions(transactions);
 
     }
 

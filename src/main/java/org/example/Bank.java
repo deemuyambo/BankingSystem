@@ -11,7 +11,7 @@ public class Bank {
 
     public Bank(){
         this.accounts = AccountSaver.loadAccounts();
-        this.transactions = new ArrayList<>();
+        this.transactions = TransactionSaver.loadTransactions();
     }
 
     public void addAccount(Account account){
@@ -53,13 +53,11 @@ public class Bank {
         }
 
         from.withdraw(amount);
-        //findAccount(receiverNumber).deposit(amount);
         receiver.deposit(amount);
-        //AccountSaver.saveAccounts(accounts);
         Logger.log(Logger.Level.INFO,  from.getAccountNumber() + " transferred R" + amount + " TO " + receiverNumber);
-        System.out.println();
         System.out.println("Transfer successful");
         transactions.add(new Transactions(TransactionType.TRANSFER_IN, amount));
+        TransactionSaver.saveTransactions(transactions);
     }
 
     public void viewAllAccountsInformation(){

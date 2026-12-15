@@ -34,33 +34,39 @@ public class Main {
                     double amount = scanner.nextDouble();
                     currentUser.withdraw(amount);
                     Logger.log(Logger.Level.INFO, "withdrawn R" + amount );
+                    System.out.println();
                     break;
 
                 case 2:
                     System.out.print("Enter amount to deposit R");
                     double amountToDeposit = scanner.nextDouble();
                     currentUser.deposit(amountToDeposit);
+                    System.out.println();
                     break;
 
                 case 3:
-                    System.out.print("Enter Account number to transfer to");
+                    System.out.print("Enter Account number to transfer to: ");
                     String accountNumber = scanner.next();
-                    System.out.print("Enter amount to transfer");
+                    System.out.print("Enter amount to transfer: R");
                     double amountTransfer = scanner.nextDouble();
                     bank.transfer(currentUser, accountNumber, amountTransfer);
+                    System.out.println();
                     break;
 
                 case 4:
                     System.out.println("***** TRANSACTION HISTORY *****");
                     currentUser.getTransactionHistory();
+                    System.out.println();
                     break;
 
                 case 5:
                     currentUser.showBalance();
+                    System.out.println();
                     break;
 
                 case 6:
                     bank.viewAllAccountsInformation();
+                    System.out.println();
                     break;
 
                 case 7:
@@ -68,9 +74,10 @@ public class Main {
                     String accountHolder = scanner.next();
                     System.out.print("Enter account number: ");
                     String accountNum = scanner.next();
-                    System.out.print("Enter the initial bank deposit: ");
+                    System.out.print("Enter the initial bank deposit: R");
                     double initialDeposit = scanner.nextDouble();
                     bank.addAccount(new Account(accountHolder, accountNum, initialDeposit));
+                    System.out.println();
                     break;
 
                 case 8:
